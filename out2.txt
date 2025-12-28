@@ -1,0 +1,10 @@
+Постфиксная запись программы:
+INTEGER a b c 4 DECL
+CHARACTER sa sb 3 DECL
+INTEGER ff 2 DECL
+sa 'abc' =
+b 5 4 - =
+c 1 b 3 - + =
+sb 'abc' 'cde' + =
+c 1 =
+

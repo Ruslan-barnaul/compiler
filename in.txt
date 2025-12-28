@@ -1,0 +1,10 @@
+PROGRAM main
+    INTEGER a, b, c
+    CHARACTER sa, sb
+    INTEGER ff
+    sa = 'abc'
+    b = 5 - 4
+    c = 1 + (b - 3)
+    sb = 'abc' + 'cde'
+    c = 1
+END main
